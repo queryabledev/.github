@@ -12,8 +12,8 @@
 
 <p align="center">
   <a href="https://queryable.dev">Website</a> ·
-  <a href="https://github.com/quarkiverse/quarkus-qeex">Quarkus Qeex</a>
   <a href="https://github.com/quarkiverse/quarkus-queryable">Quarkus Queryable repository</a> ·
+  <a href="https://github.com/quarkiverse/quarkus-qeex">Quarkus Qeex repository</a>
 </p>
 
 ## What is Queryable?
