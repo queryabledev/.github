@@ -32,3 +32,7 @@ The project currently evolves from:
   extension points.
 
 Queryable is open source under the Apache-2.0 license.
+
+Official Documentation:
+- **Quarkus Queryable** https://docs.quarkiverse.io/quarkus-queryable/dev/index.html
+- **Quarkus Qeex** https://docs.quarkiverse.io/quarkus-qeex/dev/index.html
